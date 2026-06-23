@@ -1,0 +1,81 @@
+:root {
+  --primary-color: #1a5c38;
+  /* Dark Forest Green - Primary */
+  --secondary-color: #2e7d32;
+  /* Government Green */
+  --accent-color: #c8a217;
+  /* Muted Gold Accent */
+  --bg-light: #f2f5f3;
+  /* Off-white page background */
+  --text-dark: #1c2b1e;
+  /* Deep charcoal text */
+  --text-light: #ffffff;
+  --border-color: #c5d8c8;
+  /* Subtle green-tinted border */
+  --success-color: #2e7d32;
+  --warning-color: #c8a217;
+  --danger-color: #b71c1c;
+  --card-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  --sidebar-width: 260px;
+  --topbar-height: 60px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  outline: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
